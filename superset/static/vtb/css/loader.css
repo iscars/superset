@@ -1,0 +1,6 @@
+img[src$="loading.gif"], img[alt="Loading..."] {
+  content: url("data:image/svg+xml,%3csvg viewBox='0 0 66 66' xmlns='http://www.w3.org/2000/svg'%3e%3cstyle%3esvg%7banimation:rotator 1.4s linear infinite%7d%40keyframes rotator%7b0%25%7btransform:rotate(0deg)%7d100%25%7btransform:rotate(270deg)%7d%7dcircle.omega-line%7bstroke-dasharray:187%3bstroke-dashoffset:0%3btransform-origin:center%3banimation:dash 1.4s ease-in-out infinite%7d%40keyframes dash%7b0%25%7bstroke-dashoffset:187%7d50%25%7bstroke-dashoffset:46.75%3btransform:rotate(135deg)%7d100%25%7bstroke-dashoffset:187%3btransform:rotate(450deg)%7d%7d%3c/style%3e%3ccircle fill='none' stroke-width='5' stroke-linecap='round' cx='33' cy='33' r='29' stroke='%23e3e3e3'/%3e%3ccircle class='omega-line' fill='none' stroke-width='5' stroke-linecap='round' cx='33' cy='33' r='29' stroke='%23007bff'/%3e%3c/svg%3e") !important;
+  width: 5em !important;
+  height: 5em !important;
+  border: 0 !important;
+}

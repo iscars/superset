@@ -1,0 +1,141 @@
+header {
+  margin-bottom: 0 !important;
+  border-bottom: 1px solid #22252B1F;
+}
+
+header .navbar-brand {
+  padding-right: 16px !important;
+}
+
+header .navbar-brand img {
+  width: 24px;
+}
+
+header .navbar-brand {
+  flex-direction: row !important;
+  align-items: center;
+  gap: 8px;
+  max-width: none !important;
+  margin-top: 9px;
+  margin-bottom: 9px;
+  padding-left: 40px !important;
+}
+
+header .navbar-brand:after {
+  content: "Центр Аналитики";
+  font-size: 16px;
+  font-weight: var(--vtb-font-weight-medium);
+  white-space: nowrap;
+  color: var(--vtb-text-color);
+}
+
+header > .ant-row {
+  align-items: center;
+}
+
+header .ant-menu-submenu {
+  border: none !important;
+}
+
+header .ant-menu-submenu .fa {
+  color: var(--vtb-brand-text-normal) !important;
+}
+
+header .ant-menu-item {
+  border: none !important;
+  font-size: 16px;
+  font-weight: var(--vtb-font-weight-medium);
+  line-height: 66px !important;
+}
+
+header .ant-menu-item a {
+  padding-top: 26px !important;
+  padding-bottom: 24px !important;
+}
+
+header .ant-menu-item a:hover {
+  background-color: #F3F8FA !important;
+}
+
+header .ant-menu-item a:not(.is-active):before, header .ant-menu-item a:after {
+  display: none;
+}
+
+header .ant-menu-item .is-active {
+  color: var(--vtb-brand-text-normal) !important;
+}
+
+header .ant-menu-item .is-active:before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  top: calc(100% - 3px);
+  left: 0;
+  border-top-right-radius: 4px;
+  border-top-left-radius: 4px;
+  border-color: currentcolor;
+  border-style: solid none none;
+  border-top-width: 4px;
+}
+
+a[href="/login/"] {
+  display: flex;
+  align-items: center;
+  margin-top: 2px;
+  padding-right: 36px !important;
+  line-height: 1;
+  font-size: 16px;
+  font-weight: var(--vtb-font-weight-medium);
+  text-decoration: none !important;
+  color: var(--vtb-brand-primary);
+}
+
+a[href="/login/"] i { display: none; }
+
+a[href="/login/"]:before {
+  content: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20' fill='none'><path d='M13.9375 1C15.5944 1 16.9375 2.34315 16.9375 4V16C16.9375 17.6569 15.5944 19 13.9375 19H7C5.34315 19 4 17.6569 4 16V15.7129C4 15.3539 4.2914 15.0625 4.65039 15.0625C5.0092 15.0627 5.2998 15.354 5.2998 15.7129V16C5.2998 16.9389 6.06112 17.7002 7 17.7002H13.9375C14.1685 17.7002 14.3891 17.6538 14.5898 17.5703L12.9971 16.6094C12.0971 16.0663 11.5469 15.0921 11.5469 14.041V5.91797C11.5469 4.8558 12.1084 3.87234 13.0234 3.33301L14.5703 2.42188C14.3747 2.34336 14.1612 2.2998 13.9375 2.2998H7C6.06112 2.29981 5.29981 3.06112 5.2998 4V4.34961C5.2998 4.70846 5.0092 4.99979 4.65039 5C4.29141 5 4 4.70859 4 4.34961V4C4 2.34315 5.34315 1 7 1H13.9375ZM13.6836 4.45312C13.1651 4.75875 12.8467 5.31609 12.8467 5.91797V14.041C12.8467 14.6366 13.159 15.1884 13.6689 15.4961L15.5225 16.6152C15.5966 16.4244 15.6377 16.217 15.6377 16V4C15.6377 3.77832 15.5948 3.56625 15.5176 3.37207L13.6836 4.45312ZM4.99316 6.91016C5.23487 6.64474 5.64669 6.62548 5.91211 6.86719L8.6875 9.39551C8.89923 9.58832 8.95479 9.88923 8.8457 10.1377C8.81569 10.2466 8.75627 10.3487 8.66895 10.4326L5.96094 13.0332C5.70201 13.2819 5.29064 13.2736 5.04199 13.0146C4.7935 12.7557 4.80168 12.3443 5.06055 12.0957L6.60547 10.6123H1.70312C1.34414 10.6123 1.05273 10.3209 1.05273 9.96191C1.05279 9.60298 1.34418 9.3125 1.70312 9.3125H6.66504L5.03613 7.8291C4.77071 7.58739 4.75145 7.17557 4.99316 6.91016Z' fill='%23007bff'/></svg>");
+  margin-right: 10px;
+}
+
+.ant-menu-submenu-title {
+  margin-right: 6px;
+  font-size: 16px;
+  font-weight: var(--vtb-font-weight-medium);
+  color: var(--vtb-brand-text-normal) !important;
+}
+
+.ant-menu-submenu-title svg {
+  color: inherit !important;
+}
+
+.menu {
+  padding: 8px 0 8px 28px;
+}
+
+.menu .header {
+  font-size: 19px;
+}
+
+.menu .nav-right .superset-button .fa {
+  display: none;
+}
+
+.menu .nav-right .superset-button:not(:first-child) {
+  margin-left: 16px;
+}
+
+.menu span[aria-label="import"] svg {
+  display: none;
+}
+
+.menu span[aria-label="import"] {
+  content: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='17' viewBox='0 0 16 17' fill='none'><path d='M2.21826 7.25218C2.21826 7.07218 2.28825 6.90218 2.42825 6.77218C2.69825 6.53218 3.10825 6.55218 3.34825 6.81218L7.3504 10.6386L7.35041 0.65C7.35041 0.291015 7.64142 0 8.00041 0C8.35939 0 8.6504 0.291015 8.6504 0.65V10.5752L12.2982 6.73217C12.5382 6.46217 12.9482 6.45217 13.2182 6.69217C13.4782 6.93217 13.4982 7.34217 13.2582 7.61217L8.5204 12.63C8.2404 12.94 7.7604 12.94 7.4804 12.63L2.38825 7.69218C2.26825 7.56218 2.21826 7.41218 2.21826 7.25218Z' fill='%230663EF'/><path d='M0.349609 15.5C0.349609 15.141 0.640624 14.85 0.999609 14.85H14.9996C15.3586 14.85 15.6496 15.141 15.6496 15.5C15.6496 15.859 15.3586 16.15 14.9996 16.15H0.999609C0.640624 16.15 0.349609 15.859 0.349609 15.5Z' fill='%230663EF'/></svg>");
+  width: 16px;
+  height: 16px;
+  color: var(--vtb-brand-text-normal);
+}
+
+
+
+
+

@@ -1,0 +1,14 @@
+.ant-dropdown-menu {
+  padding: 8px 0;
+  border-radius: 12px;
+  box-shadow: 0 12px 24px 0 #22252B3D, 0 1px 2px 0 #22252B1F, 0 1px 1px 0 #22252B0A inset;
+}
+
+.ant-dropdown-menu-item {
+  padding: 12px 20px !important;
+  font-size: 16px;
+}
+
+.ant-dropdown-menu-item .anticon {
+  margin-right: 4px;
+}

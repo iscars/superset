@@ -1,0 +1,57 @@
+.btn {
+  padding: 16px 24px;
+  border: none;
+  border-radius: 12px;
+  line-height: 20px;
+  font-size: 16px;
+  font-weight: var(--vtb-font-weight-medium);
+  text-transform: unset;
+}
+
+.btn-primary {
+  background-color: var(--vtb-brand-text-normal) !important;
+}
+
+.btn-primary:hover {
+  background-color: #0052E0 !important;
+}
+
+.ant-btn {
+  height: 36px;
+  padding: 0 8px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: var(--vtb-font-weight-medium);
+  text-transform: unset;
+}
+
+.ant-btn:after {
+  display: none;
+}
+
+.superset-button-primary {
+  color: #fff !important;
+  background-color: var(--vtb-brand-text-normal) !important;
+}
+
+.superset-button-primary:hover {
+  background-color: hsla(216, 100%, 44%, 1) !important;
+}
+
+.superset-button-primary:active {
+  background-color: hsla(216, 100%, 39%, 1) !important;
+}
+
+.superset-button-secondary, .superset-button-undefined, .superset-button-default {
+  color: var(--vtb-brand-text-normal) !important;
+  background-color: #0663EF14 !important;
+}
+
+.superset-button-secondary:hover, .superset-button-undefined:hover, .superset-button-default:hover {
+  background-color: hsla(216, 95%, 48%, 0.12) !important;
+}
+
+.superset-button-secondary:active, .superset-button-undefined:active, .superset-button-default:active {
+  background-color: hsla(216, 95%, 48%, 0.16) !important;
+}
+
