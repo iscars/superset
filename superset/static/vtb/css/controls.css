@@ -1,0 +1,187 @@
+.ant-slider:hover .ant-slider-rail {
+  background-color: #c6c7ca !important;
+}
+
+.ant-slider:hover .ant-slider-track {
+  background-color: var(--vtb-brand-primary) !important;
+}
+
+.ant-slider-rail {
+  height: 2px;
+  background-color: #c6c7ca;
+}
+
+.ant-slider-track {
+  height: 2px;
+  background-color: var(--vtb-brand-primary);
+}
+
+.ant-slider-handle {
+  width: 20px !important;
+  height: 20px !important;
+  margin-top: -9px !important;
+  background: #fff !important;
+  border: 4px solid var(--vtb-brand-primary) !important;
+  box-shadow: none !important;
+  opacity: 1 !important;
+  transition: none !important;
+}
+
+.ant-slider-handle:hover {
+  border-color: var(--vtb-brand-primary) !important;
+  background: #fff !important;
+}
+
+.ant-slider-handle:focus,
+.ant-slider-handle:focus-visible,
+.ant-slider-handle:active {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.ant-slider-dot {
+  width: 10px;
+  height: 10px;
+  background: white;
+  border: 2px solid #c6c7ca;
+}
+
+.ant-slider-dot-active {
+  border-color: var(--vtb-brand-primary);
+}
+
+.ant-slider-mark-text {
+  font-size: 14px !important;
+  font-weight: var(--vtb-font-weight-medium);
+  color: var(--vtb-text-color);
+}
+
+.ant-slider-mark-text-active {
+  color: var(--vtb-text-color);
+}
+
+div[tabindex="-1"]:focus,
+div[tabindex="-1"]:focus-visible,
+div[tabindex="-1"]:focus-within {
+  border-color: transparent !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* --------------------------------------- */
+
+.ant-radio .ant-radio-inner {
+  position: static;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #1D72FF !important;
+}
+
+.ant-radio-inner {
+  transition: none !important;
+}
+
+.ant-radio-inner::after {
+  display: none;
+}
+
+.ant-radio-checked .ant-radio-inner {
+  border-width: 6px !important;
+}
+
+.ant-radio-wrapper:hover .ant-radio-inner {
+  border-color: #1D72FF !important;
+}
+
+.ant-radio-input:focus + .ant-radio-inner {
+  box-shadow: none !important;
+}
+
+label.ant-radio-wrapper, label.ant-checkbox-wrapper, .ant-tree-title {
+  font-size: 16px;
+}
+
+label.ant-radio-wrapper-checked, label.ant-checkbox-wrapper-checked {
+  font-weight: 500;
+}
+
+/* --------------------------------------- */
+
+.ant-checkbox .ant-checkbox-inner, .ant-tree-checkbox .ant-tree-checkbox-inner {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px; !important;
+  border: 2px solid #1D72FF !important;
+  background: transparent !important;
+}
+
+.ant-checkbox-indeterminate .ant-checkbox-inner,
+.ant-checkbox-checked .ant-checkbox-inner,
+.ant-tree-checkbox-indeterminate .ant-tree-checkbox-inner,
+.ant-tree-checkbox-checked .ant-tree-checkbox-inner {
+  background: #1D72FF !important;
+  border-color: #1D72FF !important;
+}
+
+.ant-checkbox-inner::after, .ant-tree-checkbox-inner::after {
+  inset-inline-start: 4px !important;
+  inset-block-start: 7px !important;
+  width: 6px !important;
+  height: 10px !important;
+  border-width: 2px !important;
+  border-color: #fff !important;
+}
+
+.ant-checkbox-indeterminate .ant-checkbox-inner::after, .ant-tree-checkbox-indeterminate .ant-tree-checkbox-inner::after {
+  display: none;
+}
+
+.ant-checkbox-indeterminate .ant-checkbox-inner::before, .ant-tree-checkbox-indeterminate .ant-tree-checkbox-inner::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 12px;
+  height: 2px;
+  border-radius: 1px;
+  background: #fff;
+}
+
+.ant-checkbox::after {
+  display: none !important;
+}
+
+.ant-checkbox-wrapper:hover .ant-checkbox-inner, .ant-tree-treenode:hover .ant-tree-checkbox-inner {
+  border-color: #1D72FF !important;
+}
+
+.ant-checkbox-checked:hover .ant-checkbox-inner {
+  background: #1D72FF !important;
+  border-color: #1D72FF !important;
+}
+
+.ant-checkbox-disabled .ant-checkbox-inner, .ant-tree-checkbox-disabled .ant-tree-checkbox-inner {
+  opacity: 0.5;
+}
+
+.ant-checkbox-disabled .ant-checkbox-inner::after, .ant-tree-checkbox-disabled .ant-tree-checkbox-inner::after {
+  border-color: #fff !important;
+}
+
+.ant-checkbox-input:focus + .ant-checkbox-inner, .ant-tree-checkbox input:focus + .ant-tree-checkbox-inner {
+  box-shadow: none !important;
+}
+
+.ant-checkbox,
+.ant-checkbox-inner,
+.ant-checkbox-inner::after,
+.ant-tree-checkbox,
+.ant-tree-checkbox-inner,
+.ant-tree-checkbox-inner::after {
+  transition: none !important;
+}
+
+.ant-tree-switcher {
+  line-height: 26px;
+}

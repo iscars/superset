@@ -15,27 +15,29 @@
   border-color: #2225293D;
 }
 
-.form-control:focus, .ant-input-affix-wrapper-focused {
+.ant-form-item-control-input-content .ant-input, .ant-input-affix-wrapper {
+  height: 36px;
+  padding: 8px;
+  border-radius: 8px;
+  transition: none;
+  border: 1px solid #22252B29;
+  color: var(--vtb-text-color);
+}
+
+.ant-form-item-control-input-content .ant-input:hover, .ant-input-affix-wrapper:hover {
+  border-color: hsla(216, 12%, 15%, 0.24);
+}
+
+.ant-form-item-control-input-content .ant-input:focus, .form-control:focus, .ant-input-affix-wrapper-focused {
   border-color: var(--vtb-brand-primary) !important;
   box-shadow: none !important;
 }
 
-.ant-input-affix-wrapper {
-  height: 36px;
-  padding: 8px;
-  border: 1px solid #22252B29;
-  border-radius: 8px;
-  color: var(--vtb-text-color);
-  transition: none;
-}
-
-.ant-input-affix-wrapper:hover {
-  border-color: hsla(216, 12%, 15%, 0.24);
-}
-
 .ant-select .ant-select-selector {
-  height: 36px !important;
-  padding: 0 8px !important;
+  min-height: 36px !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  padding-left: 8px !important;
   border: 1px solid #22252B29 !important;
   border-radius: 8px !important;
   color: var(--vtb-text-color);
@@ -100,12 +102,6 @@
   display: none;
 }
 
-.ant-select-dropdown, .ant-menu-submenu-popup .ant-menu {
-  padding: 0 !important;
-  border-radius: 8px !important;
-  box-shadow: 0px 1px 1px hsla(216, 12%, 15%, 0.04), 0px 1px 2px hsla(216, 12%, 15%, 0.12), 0px 8px 16px hsla(216, 12%, 15%, 0.16);
-}
-
 .ant-select-item, .ant-menu-submenu-popup .ant-menu-item {
   height: auto !important;
   min-height: 32px !important;
@@ -134,3 +130,22 @@
   color: var(--vtb-text-color) !important;
 }
 
+.ant-select-multiple .ant-select-selection-item {
+  height: 32px;
+  border: none;
+  line-height: 24px !important;
+  border-radius: 8px;
+  background: #22252B14;
+}
+
+.ant-select-multiple .ant-select-selection-item .ant-select-selection-item-content {
+  padding: 4px 0;
+  font-size: 14px;
+}
+
+.ant-form-item-label [data-test="filter-control-name"] {
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  text-transform: unset;
+  color: #22252BB2 !important;
+}

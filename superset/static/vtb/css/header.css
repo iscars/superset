@@ -1,6 +1,7 @@
 header {
   margin-bottom: 0 !important;
   border-bottom: 1px solid #22252B1F;
+  background-color: red
 }
 
 header .navbar-brand {
@@ -22,7 +23,7 @@ header .navbar-brand {
 }
 
 header .navbar-brand:after {
-  content: "Центр Аналитики";
+  content: "Аналитика";
   font-size: 16px;
   font-weight: var(--vtb-font-weight-medium);
   white-space: nowrap;
@@ -31,14 +32,6 @@ header .navbar-brand:after {
 
 header > .ant-row {
   align-items: center;
-}
-
-header .ant-menu-submenu {
-  border: none !important;
-}
-
-header .ant-menu-submenu .fa {
-  color: var(--vtb-brand-text-normal) !important;
 }
 
 header .ant-menu-item {
@@ -53,15 +46,11 @@ header .ant-menu-item a {
   padding-bottom: 24px !important;
 }
 
-header .ant-menu-item a:hover {
-  background-color: #F3F8FA !important;
-}
-
-header .ant-menu-item a:not(.is-active):before, header .ant-menu-item a:after {
+header .ant-menu-item a:not(.is-active):before, .ant-menu-item a:after {
   display: none;
 }
 
-header .ant-menu-item .is-active {
+header .ant-menu-item .is-active, header .ant-menu-item-selected {
   color: var(--vtb-brand-text-normal) !important;
 }
 
@@ -97,14 +86,23 @@ a[href="/login/"]:before {
   margin-right: 10px;
 }
 
-.ant-menu-submenu-title {
+header .ant-menu-submenu-title {
+  position: relative;
+  top: -7px !important;
   margin-right: 6px;
   font-size: 16px;
   font-weight: var(--vtb-font-weight-medium);
+}
+
+header .ant-menu-submenu-title:hover {
   color: var(--vtb-brand-text-normal) !important;
 }
 
-.ant-menu-submenu-title svg {
+header .ant-menu-submenu-title:not(.main-nav .ant-menu-submenu-title) {
+  color: var(--vtb-brand-text-normal) !important;
+}
+
+header .ant-menu-submenu-title svg {
   color: inherit !important;
 }
 

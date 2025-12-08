@@ -74,6 +74,9 @@
   border-radius: 8px;
   overflow: hidden;
 }
+.superset-list-view table .table-row-selected {
+  background-color: #1D72FF14;
+}
 
 .superset-list-view table th {
   padding: 4px 12px !important;
@@ -81,8 +84,17 @@
   font-size: 16px;
 }
 
+.superset-list-view table th [aria-label*="checkbox"] {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+.superset-list-view table td:first-child {
+  padding-left: 12px !important;
+}
+
 .superset-list-view table tr:hover {
-  background-color: transparent !important;
+  background-color: #1D72FF0A !important;
 }
 
 .superset-list-view table .table-cell {
@@ -129,4 +141,25 @@
 
 .superset-list-view table span[aria-label="favorite-selected"]  {
   content: url("data:image/svg+xml;utf8,<svg width='22' height='22' viewBox='0 0 21 21' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M11.839 0.8682C11.3015 -0.289399 9.65574 -0.289401 9.11814 0.868198L7.14704 5.11256C6.92848 5.58319 6.4822 5.90743 5.96706 5.96986L1.32133 6.53292C0.0542637 6.68648 -0.454291 8.25164 0.480524 9.12065L3.90805 12.3069C4.2881 12.6602 4.45857 13.1848 4.35876 13.694L3.45864 18.2864C3.21315 19.5389 4.54455 20.5062 5.6599 19.8857L9.74933 17.6105C10.2028 17.3582 10.7544 17.3582 11.2079 17.6105L15.2973 19.8857C16.4126 20.5062 17.744 19.5389 17.4985 18.2863L16.5984 13.694C16.4986 13.1848 16.6691 12.6602 17.0491 12.3069L20.4767 9.12065C21.4115 8.25165 20.9029 6.68648 19.6359 6.53292L14.9901 5.96986C14.475 5.90743 14.0287 5.58319 13.8102 5.11256L11.839 0.8682Z' fill='%23677283'/></svg>");
+}
+
+.superset-list-view table span[aria-label="checkbox-off"] svg,
+.superset-list-view table span[aria-label="checkbox-on"] svg,
+.superset-list-view table span[aria-label="checkbox-half"] svg,
+.enable-cross-filters svg {
+  display: none;
+}
+
+.superset-list-view table span[aria-label="checkbox-off"],
+.enable-cross-filters[aria-checked="false"] {
+  content: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M4 1H16C17.6569 1 19 2.34315 19 4V16C19 17.6569 17.6569 19 16 19H4C2.34315 19 1 17.6569 1 16V4C1 2.34315 2.34315 1 4 1Z' stroke='%231D72FF' stroke-width='2'/%3E%3C/svg%3E");
+}
+
+.superset-list-view table span[aria-label="checkbox-on"],
+.enable-cross-filters[aria-checked="true"] {
+  content: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 4C0 1.79086 1.79086 0 4 0H16C18.2091 0 20 1.79086 20 4V16C20 18.2091 18.2091 20 16 20H4C1.79086 20 0 18.2091 0 16V4Z' fill='%231D72FF'/%3E%3Cpath d='M14.1797 6.30469C14.5863 5.8982 15.2458 5.89818 15.6523 6.30469C16.0589 6.71126 16.0589 7.37073 15.6523 7.77734L8.98633 14.4434L5.30664 10.7637C4.89778 10.3545 4.89779 9.69141 5.30664 9.28223C5.7159 8.87297 6.37981 8.87297 6.78906 9.28223L8.99609 11.4883L14.1797 6.30469Z' fill='white'/%3E%3C/svg%3E");
+}
+
+.superset-list-view table span[aria-label="checkbox-half"] {
+  content: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 4C0 1.79086 1.79086 0 4 0H16C18.2091 0 20 1.79086 20 4V16C20 18.2091 18.2091 20 16 20H4C1.79086 20 0 18.2091 0 16V4Z' fill='%231D72FF'/%3E%3Crect x='4' y='9' width='12' height='2' rx='1' fill='white'/%3E%3C/svg%3E");
 }

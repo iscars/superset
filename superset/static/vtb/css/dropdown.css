@@ -12,3 +12,92 @@
 .ant-dropdown-menu-item .anticon {
   margin-right: 4px;
 }
+
+.ant-menu-submenu {
+  border: none !important;
+}
+
+.ant-menu-submenu .fa {
+  width: auto !important;
+  color: var(--vtb-brand-text-normal) !important;
+  margin-left: 0 !important;
+  /*margin-right: 12px !important;*/
+}
+
+.ant-menu-item a:hover {
+  background-color: #F3F8FA !important;
+}
+
+.ant-menu-item .fa {
+  margin-right: 12px;
+}
+
+.ant-menu-item-divider {
+  margin: 8px 0 !important;
+}
+
+.ant-menu-item-group-title {
+  padding: 16px 20px 8px;
+  line-height: 16px;
+  color: #22252BB2;
+;
+}
+
+.ant-menu-submenu-popup .ant-menu-item a {
+  display: flex;
+  align-items: center;
+}
+
+.ant-menu-submenu-popup .ant-menu .fa {
+  margin: -14px 8px -14px -8px !important;
+}
+
+.fa-database {
+  content: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M18.368 11.65a3.65 3.65 0 0 1 3.265 0l7.482 3.743a.75.75 0 0 1 0 1.341l-2.626 1.314 2.626 1.313a.75.75 0 0 1 0 1.341l-2.627 1.315 2.558 1.278a.75.75 0 0 1 0 1.342l-7.413 3.707a3.65 3.65 0 0 1-3.265 0l-7.414-3.707a.75.75 0 0 1 0-1.342l2.558-1.278-2.627-1.315a.75.75 0 0 1 0-1.34l2.627-1.314-2.627-1.314a.75.75 0 0 1 0-1.341zm3.265 12.794a3.65 3.65 0 0 1-3.265 0l-3.403-1.7-2.445 1.222 6.43 3.215c.66.33 1.44.33 2.1 0l6.43-3.215-2.445-1.223zm0-3.968a3.65 3.65 0 0 1-3.265 0l-3.403-1.702-2.516 1.257 6.5 3.25c.662.331 1.44.331 2.102 0l6.5-3.25-2.516-1.257zm-.582-7.662a2.35 2.35 0 0 0-2.102 0l-6.5 3.25 6.5 3.249c.662.33 1.44.33 2.102 0l6.5-3.25z' fill='%231d72ff'/%3E%3C/svg%3E");
+}
+
+.fa-search {
+  content: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M19 12c3.87 0 7 3.13 7 7a6.98 6.98 0 0 1-1.72 4.6l3.5 3.511a.65.65 0 1 1-.92.918l-3.523-3.532A6.97 6.97 0 0 1 19 26c-3.87 0-7-3.13-7-7s3.13-7 7-7m0 1.3a5.71 5.71 0 0 0-5.7 5.7c0 3.14 2.56 5.7 5.7 5.7s5.7-2.56 5.7-5.7-2.56-5.7-5.7-5.7' fill='%231d72ff'/%3E%3C/svg%3E");
+}
+
+.fa-bar-chart {
+  content: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M25.078 17.041a1.95 1.95 0 0 1 1.95 1.95v7.706h1.038a.65.65 0 0 1 0 1.3H11.934a.65.65 0 1 1 0-1.3h1.038v-5.706a1.95 1.95 0 0 1 3.9 0v5.706h1.178v-3.143a1.95 1.95 0 0 1 3.9 0v3.143h1.178v-7.706a1.95 1.95 0 0 1 1.95-1.95m-10.156 3.3a.65.65 0 0 0-.65.65v5.706h1.3v-5.706a.65.65 0 0 0-.65-.65M20 22.903a.65.65 0 0 0-.65.65v3.144h1.3v-3.143a.65.65 0 0 0-.65-.65m5.078-4.562a.65.65 0 0 0-.65.65v7.706h1.3v-7.706a.65.65 0 0 0-.65-.65m0-6.65a2 2 0 1 1-.931 3.77l-2.287 2.12-.017-.044a2 2 0 1 1-3.834.586l-1.754-.941a2 2 0 1 1 .636-1.134l1.659.89q-.048.052-.093.106A2 2 0 0 1 20 16.316c.37 0 .717.1 1.015.276l2.24-2.076a2 2 0 0 1 1.823-2.824M20 17.616a.7.7 0 1 0 0 1.4.7.7 0 0 0 0-1.4m-5.078-2.625a.7.7 0 1 0 0 1.4.7.7 0 0 0 0-1.4m10.156-2a.7.7 0 1 0 0 1.4.7.7 0 0 0 0-1.4' fill='%231d72ff'/%3E%3C/svg%3E");
+}
+
+.fa-dashboard {
+  content: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M15.408 17.29q.087 0 .17.01a1.3 1.3 0 0 1 1.13 1.289V26.7q0 .06-.006.117A1.3 1.3 0 0 1 15.408 28H13.3a1.3 1.3 0 0 1-1.3-1.3v-8.11a1.3 1.3 0 0 1 1.3-1.3zm11.292 0q.07 0 .139.006A1.3 1.3 0 0 1 28 18.589V26.7a1.3 1.3 0 0 1-1.3 1.3h-7.4a1.3 1.3 0 0 1-1.3-1.3v-8.11q0-.06.005-.117A1.3 1.3 0 0 1 19.3 17.29zm-13.1 1.299a.3.3 0 0 0-.3.3V26.4a.3.3 0 0 0 .3.3h1.507a.3.3 0 0 0 .301-.3v-7.51a.3.3 0 0 0-.3-.3zm6 0a.3.3 0 0 0-.3.3V26.4a.3.3 0 0 0 .3.3h6.8a.3.3 0 0 0 .3-.3v-7.51a.3.3 0 0 0-.3-.3zM26.7 12a1.3 1.3 0 0 1 1.3 1.3v1.4a1.3 1.3 0 0 1-1.3 1.3H13.3q-.07 0-.139-.007A1.3 1.3 0 0 1 12 14.7v-1.4a1.3 1.3 0 0 1 1.3-1.3zm-13.1 1.3a.3.3 0 0 0-.3.3v.8a.3.3 0 0 0 .3.3h12.8a.3.3 0 0 0 .3-.3v-.8a.3.3 0 0 0-.3-.3z' fill='%231d72ff'/%3E%3C/svg%3E");
+}
+
+.ant-menu-submenu-popup .ant-menu .ant-menu-submenu-title {
+  top: 0;
+  line-height: 20px;
+  margin: 0 !important;
+  height: auto !important;
+  padding: 12px 20px !important;
+  font-size: 16px;
+  color: var(--vtb-text-color) !important;
+}
+
+.ant-menu-submenu-popup .ant-menu  i {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.ant-menu-submenu-popup .ant-menu .ant-menu-submenu-arrow {
+  top: 50%;
+  width: 5px !important;
+}
+
+.ant-menu .ant-menu-submenu-vertical .ant-menu-submenu-title .ant-menu-submenu-arrow {
+  content: url("data:image/svg+xml,%3Csvg width='6' height='8' viewBox='0 0 6 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 1.00195C0.000138939 0.136389 1.02542 -0.320148 1.66895 0.258789L4.77734 3.05566C5.13091 3.37379 5.13042 3.9285 4.77637 4.24609L1.66797 7.03516C1.02407 7.61276 -9.87998e-06 7.15504 0 6.29004V1.00195Z' fill='%231D72FF'/%3E%3C/svg%3E");
+}
+
+.ant-menu .ant-menu-submenu-vertical .ant-menu-submenu-arrow:before, .ant-menu .ant-menu-submenu-vertical .ant-menu-submenu-arrow:after {
+  display: none;
+}
+
+.ant-select-dropdown, .ant-menu-submenu-popup .ant-menu {
+  padding: 8px 0 !important;
+  border-radius: 8px !important;
+  box-shadow: 0px 1px 1px hsla(216, 12%, 15%, 0.04), 0px 1px 2px hsla(216, 12%, 15%, 0.12), 0px 8px 16px hsla(216, 12%, 15%, 0.16);
+}

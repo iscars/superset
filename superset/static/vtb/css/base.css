@@ -1,5 +1,80 @@
+/* Подключение шрифтов VTBGroupUI */
+@font-face {
+  font-family: 'VTBGroupUI';
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src:
+    url('../fonts/VTBGroupUI-Bold.woff2') format('woff2'),
+    url('../fonts/VTBGroupUI-Bold.woff') format('woff'),
+    url('../fonts/VTBGroupUI-Bold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'VTBGroupUI';
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src:
+    url('../fonts/VTBGroupUI-DemiBold.woff2') format('woff2'),
+    url('../fonts/VTBGroupUI-DemiBold.woff') format('woff'),
+    url('../fonts/VTBGroupUI-DemiBold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'VTBGroupUI';
+  font-weight: 550;
+  font-style: normal;
+  font-display: swap;
+  src:
+    url('../fonts/VTBGroupUI-SemiBold.woff2') format('woff2'),
+    url('../fonts/VTBGroupUI-SemiBold.woff') format('woff'),
+    url('../fonts/VTBGroupUI-SemiBold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'VTBGroupUI';
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src:
+    url('../fonts/VTBGroupUI-Medium.woff2') format('woff2'),
+    url('../fonts/VTBGroupUI-Medium.woff') format('woff'),
+    url('../fonts/VTBGroupUI-Medium.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'VTBGroupUI';
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src:
+    url('../fonts/VTBGroupUI-Regular.woff2') format('woff2'),
+    url('../fonts/VTBGroupUI-Regular.woff') format('woff'),
+    url('../fonts/VTBGroupUI-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'VTBGroupUI';
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  src:
+    url('../fonts/VTBGroupUI-Light.woff2') format('woff2'),
+    url('../fonts/VTBGroupUI-Light.woff') format('woff'),
+    url('../fonts/VTBGroupUI-Light.ttf') format('truetype');
+}
+
+html,
+body {
+  font-family: 'VTBGroupUI', sans-serif;
+}
+
 body {
   background: #F4F5F6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 

@@ -3,8 +3,21 @@
   border-radius: 8px;
 }
 
+.ant-card-bordered {
+  border: none !important;
+}
+
 .ant-card:hover {
-  box-shadow: 0 12px 24px 0 #22252B3D, 0 1px 2px 0 #22252B1F, 0 1px 1px 0 #22252B0A inset;
+  box-shadow: none;
+  background-color: #1D72FF0A;
+}
+
+.card-selected {
+  border-color: transparent !important;
+}
+
+.card-selected .ant-card {
+  background-color: #1D72FF14;
 }
 
 .ant-card-body {
