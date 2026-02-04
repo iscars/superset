@@ -1,0 +1,23 @@
+.ant-tabs-ink-bar {
+  border-top-right-radius: 4px;
+  border-top-left-radius: 4px;
+  border-color: var(--vtb-brand-primary);
+  border-style: solid none none;
+  border-top-width: 4px;
+}
+
+.ant-tabs-tab-btn {
+  text-transform: capitalize !important;
+  font-size: 16px !important;
+  color: var(--vtb-text-color) !important;
+  font-weight: var(--vtb-font-weight-medium) !important;
+}
+
+.ant-tabs-tab-btn[aria-selected="true"],
+.ant-tabs-tab-btn:focus,
+.ant-tabs-tab-remove:focus,
+.ant-tabs-tab-btn:active,
+.ant-tabs-tab-remove:active,
+.ant-tabs-tab-active {
+  color: var(--vtb-brand-primary) !important;
+}

@@ -185,3 +185,62 @@ label.ant-radio-wrapper-checked, label.ant-checkbox-wrapper-checked {
 .ant-tree-switcher {
   line-height: 26px;
 }
+
+.ant-badge-not-a-wrapper .ant-badge-count {
+  background: var(--vtb-brand-primary);
+}
+
+/* --------------------------------------- */
+
+/* Переводы */
+.ant-radio-wrapper:has(input[value="Last day"]) > span:last-child,
+.ant-radio-wrapper:has(input[value="Last week"]) > span:last-child,
+.ant-radio-wrapper:has(input[value="Last month"]) > span:last-child,
+.ant-radio-wrapper:has(input[value="Last quarter"]) > span:last-child,
+.ant-radio-wrapper:has(input[value="Last year"]) > span:last-child,
+.ant-radio-wrapper:has(input[value="previous calendar week"]) > span:last-child,
+.ant-radio-wrapper:has(input[value="previous calendar month"]) > span:last-child,
+.ant-radio-wrapper:has(input[value="previous calendar year"]) > span:last-child {
+  font-size: 0;
+  position: relative;
+}
+
+.ant-radio-wrapper:has(input[value="Last day"]) > span:last-child::after {
+  content: "Последний день";
+  font-size: 16px;
+}
+
+.ant-radio-wrapper:has(input[value="Last week"]) > span:last-child::after {
+  content: "Последняя неделя";
+  font-size: 16px;
+}
+
+.ant-radio-wrapper:has(input[value="Last month"]) > span:last-child::after {
+  content: "Последний месяц";
+  font-size: 16px;
+}
+
+.ant-radio-wrapper:has(input[value="Last quarter"]) > span:last-child::after {
+  content: "Последний квартал";
+  font-size: 16px;
+}
+
+.ant-radio-wrapper:has(input[value="Last year"]) > span:last-child::after {
+  content: "Последний год";
+  font-size: 16px;
+}
+
+.ant-radio-wrapper:has(input[value="previous calendar week"]) > span:last-child::after {
+  content: "Предыдущая календарная неделя";
+  font-size: 16px;
+}
+
+.ant-radio-wrapper:has(input[value="previous calendar month"]) > span:last-child::after {
+  content: "Предыдущий календарный месяц";
+  font-size: 16px;
+}
+
+.ant-radio-wrapper:has(input[value="previous calendar year"]) > span:last-child::after {
+  content: "Предыдущий календарный год";
+  font-size: 16px;
+}

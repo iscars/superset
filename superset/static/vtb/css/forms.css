@@ -1,7 +1,17 @@
+.ant-form-item-label [data-test="filter-control-name"],
+.ant-form-item-label,
+.ant-form-item-label *,
+.ControlHeader label,
+.control-label,
+.metrics-select label span:first-of-type {
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  text-transform: capitalize !important;
+  color: #22252BB2 !important;
+}
+
 .control-label {
   margin-bottom: 8px;
-  text-transform: unset;
-  color: rgba(34, 37, 43, 0.70);
 }
 
 .form-control {
@@ -9,28 +19,77 @@
   border-radius: 12px !important;
   border: 1px solid rgba(34, 37, 43, 0.16);
   font-size: 16px;
+  box-shadow: none !important;
 }
 
 .form-control:hover {
   border-color: #2225293D;
 }
 
-.ant-form-item-control-input-content .ant-input, .ant-input-affix-wrapper {
+.anticon[aria-label="refresh"] svg {
+  color: var(--vtb-brand-primary) !important;
+}
+
+.ant-input:not(.ant-input-affix-wrapper .ant-input),
+.ant-input-affix-wrapper,
+.ant-form-item-control-input-content [tabindex="0"]:has(.anticon-calendar),
+.ant-picker, .ant-input-number-input,
+.metrics-select > div:last-of-type > div {
   height: 36px;
-  padding: 8px;
-  border-radius: 8px;
+  padding: 8px !important;
+  border-radius: 8px !important;
   transition: none;
   border: 1px solid #22252B29;
   color: var(--vtb-text-color);
+  box-shadow: none !important;
+  font-size: 16px;
 }
 
-.ant-form-item-control-input-content .ant-input:hover, .ant-input-affix-wrapper:hover {
+textarea.ant-input {
+  height: auto !important;
+}
+
+.ant-input:hover,
+.ant-input-affix-wrapper:hover,
+.ant-form-item-control-input-content [tabindex="0"]:has(.anticon-calendar):hover,
+.ant-picker:hover,
+.ant-input-number-input:hover,
+.metrics-select > div:last-of-type > div:hover{
   border-color: hsla(216, 12%, 15%, 0.24);
+  background-color: transparent;
 }
 
-.ant-form-item-control-input-content .ant-input:focus, .form-control:focus, .ant-input-affix-wrapper-focused {
+.ant-input:focus,
+.form-control:focus,
+.ant-input-affix-wrapper-focused,
+.ant-form-item-control-input-content [tabindex="0"]:has(.anticon-calendar):focus,
+.ant-picker:focus,
+.ant-input-number-input:focus {
   border-color: var(--vtb-brand-primary) !important;
   box-shadow: none !important;
+}
+
+.ant-input-number {
+  border: none;
+  box-shadow: none;
+}
+
+.ant-input-number-handler-wrap {
+  width: 20px;
+  background: transparent;
+}
+
+.ant-picker-input input {
+  font-size: 16px;
+}
+
+.anticon-calendar svg {
+  display: none;
+}
+
+.anticon-calendar {
+  height: 16px;
+  content: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 5.02V18a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V5.02zM4.276 13.322a.264.264 0 0 0-.263.264v1.979c0 .145.118.264.263.264h1.979a.265.265 0 0 0 .265-.264v-1.98a.265.265 0 0 0-.265-.263zm4.746 0a.264.264 0 0 0-.263.264v1.979c0 .145.118.264.263.264h1.979a.264.264 0 0 0 .264-.264v-1.98a.264.264 0 0 0-.264-.263zM4.266 8.461a.264.264 0 0 0-.264.264v1.978c0 .146.118.265.264.265h1.978a.265.265 0 0 0 .265-.265V8.725a.265.265 0 0 0-.265-.264zm4.745 0a.264.264 0 0 0-.264.264v1.978c0 .146.118.265.264.265h1.978a.265.265 0 0 0 .264-.265V8.725a.264.264 0 0 0-.264-.264zm4.745 0a.264.264 0 0 0-.264.264v1.978c0 .146.118.264.264.265h1.978a.265.265 0 0 0 .265-.265V8.725a.264.264 0 0 0-.265-.264zM18 0a2 2 0 0 1 2 2v1.02H0V2a2 2 0 0 1 2-2z' fill='%2322252b'/%3E%3C/svg%3E");
 }
 
 .ant-select .ant-select-selector {
@@ -69,6 +128,22 @@
 
 .ant-select-selection-item {
   line-height: 34px !important;
+}
+
+.ant-picker-cell-selected .ant-picker-cell-inner {
+  background-color: var(--vtb-brand-primary) !important;
+}
+
+.ant-picker-cell-selected .ant-picker-cell-inner::before {
+  border-color: var(--vtb-brand-primary) !important;
+}
+
+.ant-picker-now-btn {
+  color: var(--vtb-brand-primary) !important;
+}
+
+.ant-picker-time-panel-column > li.ant-picker-time-panel-cell-selected .ant-picker-time-panel-cell-inner {
+  background: #1D72FF14;
 }
 
 .ant-select-arrow {
@@ -131,7 +206,7 @@
 }
 
 .ant-select-multiple .ant-select-selection-item {
-  height: 32px;
+  height: 30px;
   border: none;
   line-height: 24px !important;
   border-radius: 8px;
@@ -143,9 +218,57 @@
   font-size: 14px;
 }
 
-.ant-form-item-label [data-test="filter-control-name"] {
-  font-size: 14px !important;
-  font-weight: 400 !important;
-  text-transform: unset;
-  color: #22252BB2 !important;
+.metrics-select .css-iyxd9c {
+  display: none !important;
+}
+
+.metrics-select > div:last-of-type {
+  padding: 0;
+  border: none !important;
+}
+
+.metrics-select > div:last-of-type > div {
+  padding-right: 32px !important;
+  color: #B2B2B2 !important;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='8' height='6' viewBox='0 0 8 6' fill='none'><path d='M6.52842 6.03381e-05C7.39409 7.02155e-05 7.85081 1.02531 7.27183 1.66888L4.47505 4.77767C4.15694 5.13127 3.60241 5.13087 3.2848 4.77681L0.495853 1.66775C-0.0817469 1.02385 0.375253 -9.8696e-06 1.24025 0L6.52842 6.03381e-05Z' fill='%2322252B'/></svg>");
+  background-position: right 12px top 15px;
+  background-repeat: no-repeat;
+}
+
+.metrics-select .css-gp3e7z {
+  height: 30px;
+  margin-top: -6px;
+  border: none;
+  line-height: 24px !important;
+  border-radius: 8px;
+  background: #22252B14;
+}
+
+.metrics-select .css-gp3e7z > div:last-of-type {
+  display: none;
+}
+
+.metrics-select .css-1eh3pxi {
+  order: 1;
+  border: none !important;
+}
+
+.metrics-select > div:last-of-type .anticon svg {
+  display: none;
+}
+
+.metrics-select .css-1eh3pxi {
+  width: 20px;
+}
+
+.metrics-select .css-1eh3pxi .anticon {
+  width: 8px;
+  height: 8px;
+  margin-top: 11px;
+  content: url("data:image/svg+xml,%3Csvg width='12' height='12' viewBox='0 0 12 12' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M10.472.22a.75.75 0 0 1 1.061 1.06L6.937 5.877l4.596 4.596a.75.75 0 1 1-1.06 1.06L5.876 6.937 1.28 11.533a.75.75 0 1 1-1.06-1.06l4.596-4.596L.22 1.28A.75.75 0 0 1 1.28.22l4.597 4.596z' fill='%2322252b' fill-opacity='.7'/%3E%3C/svg%3E");
+}
+
+.metrics-select .css-i7f0tq {
+  font-size: 14px;
+  color: var(--vtb-text-color) !important;
 }

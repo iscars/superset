@@ -2,6 +2,7 @@
   padding: 50px 36px 36px;
   border-top-right-radius: 24px;
   border-top-left-radius: 24px;
+  border: none;
   background-color: transparent;
 }
 
@@ -84,4 +85,61 @@
 
 .superset-list-view .ant-alert-info .ant-alert-close-icon:before {
   content: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M4.532 3.328a.4.4 0 0 1 .566.008L10.006 8.5l4.863-5.161a.4.4 0 0 1 .566-.01l.863.835a.4.4 0 0 1 .009.565L11.4 9.935l5.224 5.488a.4.4 0 0 1-.008.565l-.86.836a.4.4 0 0 1-.567-.008l-5.18-5.443-5.135 5.441a.4.4 0 0 1-.565.01l-.863-.835a.4.4 0 0 1-.01-.565l5.178-5.487L3.663 4.73a.4.4 0 0 1 .009-.566z' fill='%2322252b'/%3E%3C/svg%3E");
+}
+
+.alert, .ant-alert {
+  padding: 15px;
+  border: 1px solid;
+  border-radius: 12px;
+  font-size: 16px;
+  color: hsla(216, 12%, 15%, 0.7);
+}
+
+.alert.alert-warning, .ant-alert-warning {
+  border-color: #f1d3c5;
+  background-color: #faf0eb;
+}
+
+.ant-alert-message {
+  font-size: inherit !important;
+  font-weight: 500 !important;
+  color: hsla(216, 12%, 15%, 1) !important;
+}
+
+.ant-alert-description {
+  font-size: inherit !important;
+  color: hsla(216, 12%, 15%, 0.7) !important;
+}
+
+.alert button.close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  margin: -7px -7px -7px 15px;
+  border-radius: 8px;
+  font-size: 0;
+  opacity: 1;
+}
+
+.alert button.close:hover {
+  background-color: hsla(216, 12%, 15%, 0.08);
+}
+
+.alert button.close::before {
+  width: 16px;
+  height: 16px;
+  content: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M2.343 2.343a.75.75 0 000 1.06L6.94 8l-4.596 4.596a.75.75 0 001.06 1.06L8 9.062l4.596 4.596a.75.75 0 001.06-1.06L9.062 8l4.596-4.596a.75.75 0 00-1.06-1.06L8 6.938 3.404 2.343a.75.75 0 00-1.06 0z' fill='%22252b'/></svg>");
+}
+
+.ant-alert-warning .ant-alert-icon svg {
+  display: none;
+}
+
+.ant-alert-warning .ant-alert-icon {
+  width: 22px;
+  height: 22px;
+  margin-right: 12px;
+  content: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23c24100' fill-rule='evenodd' clip-rule='evenodd' d='M12 23c6.075 0 11-4.925 11-11S18.075 1 12 1 1 5.925 1 12s4.925 11 11 11zm-1-6.09c0-.221.18-.4.4-.4h1.2c.22 0 .4.179.4.4v1.2a.4.4 0 01-.4.4h-1.2a.4.4 0 01-.4-.4v-1.2zm0-11c0-.221.18-.4.4-.4h1.2c.22 0 .4.179.4.4v8.2a.4.4 0 01-.4.4h-1.2a.4.4 0 01-.4-.4v-8.2z'/></svg>");
 }
