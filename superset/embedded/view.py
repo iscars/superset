@@ -57,10 +57,11 @@ class EmbeddedView(BaseSupersetView):
 
         assert embedded is not None
 
-        # validate request referrer in allowed domains
+        # validate request referrer/origin in allowed domains (Origin fallback for iframes)
         is_referrer_allowed = not embedded.allowed_domains
+        referrer_or_origin = request.referrer or request.headers.get("Origin") or ""
         for domain in embedded.allowed_domains:
-            if same_origin(request.referrer, domain):
+            if same_origin(referrer_or_origin, domain):
                 is_referrer_allowed = True
                 break
 
