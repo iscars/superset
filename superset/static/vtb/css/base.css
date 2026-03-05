@@ -84,3 +84,8 @@ a {
 a:hover {
   color: #0052E0;
 }
+
+body.superset-embedded li.ant-dropdown-menu-submenu:has(.ant-dropdown-menu-submenu-title[title="Download"]),
+body.superset-embedded li.ant-dropdown-menu-submenu:has(.ant-dropdown-menu-submenu-title[title="Сохранить"]) {
+  display: none !important;
+}

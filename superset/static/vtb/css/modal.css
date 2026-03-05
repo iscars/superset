@@ -46,12 +46,12 @@
 }
 
 .ant-modal-footer .superset-button + .superset-button {
-  margin-left: 16px;
+  margin-left: 12px;
 }
 
 .ant-modal-footer .superset-button {
-  padding-left: 24px;
-  padding-right: 24px;
+  padding-left: 16px;
+  padding-right: 16px;
   height: 52px;
   border-radius: 12px;
 }

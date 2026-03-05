@@ -7,7 +7,6 @@
 }
 
 .ant-tabs-tab-btn {
-  text-transform: capitalize !important;
   font-size: 16px !important;
   color: var(--vtb-text-color) !important;
   font-weight: var(--vtb-font-weight-medium) !important;

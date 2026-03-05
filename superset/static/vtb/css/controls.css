@@ -97,7 +97,7 @@ div[tabindex="-1"]:focus-within {
   box-shadow: none !important;
 }
 
-label.ant-radio-wrapper, label.ant-checkbox-wrapper, .ant-tree-title {
+label.ant-radio-wrapper, label.ant-radio-wrapper span, label.ant-checkbox-wrapper, .ant-tree-title {
   font-size: 16px;
 }
 
@@ -243,4 +243,8 @@ label.ant-radio-wrapper-checked, label.ant-checkbox-wrapper-checked {
 .ant-radio-wrapper:has(input[value="previous calendar year"]) > span:last-child::after {
   content: "Предыдущий календарный год";
   font-size: 16px;
+}
+
+div:has(+ input.input-sm) {
+  flex: none;
 }

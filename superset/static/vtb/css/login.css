@@ -1,7 +1,7 @@
 #loginbox {
   width: 100%;
   margin-left: 0;
-  background-image: url('/static/assets/images/vtb/login.png');
+  background-image: url('/static/vtb/login.png');
   background-size: 35%;
   background-position: right 10% center;
   background-repeat: no-repeat;

@@ -1,10 +1,5 @@
 .ant-card {
   border: none;
-  border-radius: 8px;
-}
-
-.ant-card-bordered {
-  border: none !important;
 }
 
 .ant-card:hover {
@@ -20,8 +15,18 @@
   background-color: #1D72FF14;
 }
 
-.ant-card-body {
-  padding: 16px !important;
+.css-1sred2u .ant-card-body {
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.ant-collapse-content-box .ant-card-bordered {
+  border: none !important;
+  border-radius: 8px;
+}
+
+[class$="-ResultSet"] .ant-card-body {
+  padding: 6px !important;
 }
 
 .ant-card-meta-title {
@@ -64,7 +69,7 @@
 }
 
 .title-panel .ant-tag:hover {
-  background: #0663EF14 !important; 
+  background: #0663EF14 !important;
 }
 
 .ant-card .titleRow {

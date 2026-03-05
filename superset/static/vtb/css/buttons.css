@@ -5,7 +5,6 @@
   line-height: 20px;
   font-size: 16px;
   font-weight: var(--vtb-font-weight-medium);
-  text-transform: capitalize;
 }
 
 .btn-primary, .ant-btn-primary {
@@ -22,13 +21,47 @@
   min-height: 36px;
   padding: 0 8px;
   border-radius: 8px;
-  font-size: 16px;
-  font-weight: var(--vtb-font-weight-medium);
-  text-transform: capitalize;
+  font-size: 16px !important;
+  font-weight: var(--vtb-font-weight-medium) !important;
+}
+
+.ant-btn[disabled] {
+  opacity: 0.6;
 }
 
 .ant-btn:after {
   display: none;
+}
+
+.ant-btn-group button.ant-btn:first-of-type {
+  border-radius: 8px 0 0 8px !important;
+}
+
+.ant-btn-group button.ant-btn:nth-of-type(2) {
+  border-radius: 0 8px 8px 0 !important;
+}
+
+.ant-btn-icon-only {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.ant-btn-icon-only span {
+  margin-left: 0 !important;
+}
+
+.btn, .ant-btn {
+  text-transform: capitalize;
+}
+
+.btn span, .ant-btn span {
+  text-transform: lowercase;
+}
+
+.btn span::first-letter, .ant-btn span::first-letter {
+  text-transform: uppercase;
 }
 
 .superset-button-primary {
@@ -46,11 +79,15 @@
 
 .superset-button-secondary, .superset-button-undefined, .superset-button-default {
   color: var(--vtb-brand-text-normal) !important;
-  background-color: #0663EF14 !important;
+  background-color: transparent !important;
+}
+
+.superset-button-secondary i, .superset-button-undefined i, .superset-button-default i, .superset-button-secondary span, .superset-button-undefined span, .superset-button-default span {
+  color: inherit !important;
 }
 
 .superset-button-secondary:hover, .superset-button-undefined:hover, .superset-button-default:hover {
-  background-color: hsla(216, 95%, 48%, 0.12) !important;
+  background-color: #0663EF14 !important;
 }
 
 .superset-button-secondary:active, .superset-button-undefined:active, .superset-button-default:active {
@@ -63,10 +100,14 @@
   color: var(--vtb-brand-primary) !important;
 }
 
-.ant-btn.ant-dropdown-trigger svg {
+.ant-btn.ant-dropdown-trigger [aria-label="more-horiz"] svg {
   display: none;
 }
 
-.ant-btn.ant-dropdown-trigger span {
+.ant-btn.ant-dropdown-trigger [aria-label="more-horiz"] {
   content: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M17 8a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4M3 8a2 2 0 1 0 0 4 2 2 0 0 0 0-4' fill='%231d72ff'/%3E%3C/svg%3E");
+}
+
+.css-et2cgc.ant-dropdown-button button.ant-btn.ant-btn-default:first-of-type {
+  width: auto;
 }

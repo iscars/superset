@@ -1,6 +1,7 @@
 .ant-form-item-label [data-test="filter-control-name"],
 .ant-form-item-label,
-.ant-form-item-label *,
+.ant-form-item-label span,
+.ant-form-item-label div,
 .ControlHeader label,
 .control-label,
 .metrics-select label span:first-of-type {
@@ -24,6 +25,11 @@
 
 .form-control:hover {
   border-color: #2225293D;
+}
+
+.form-control.input-sm {
+  height: 36px;
+  border-radius: 8px !important;
 }
 
 .anticon[aria-label="refresh"] svg {
